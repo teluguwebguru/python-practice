@@ -1,6 +1,11 @@
-for i in range(1,6):#rows
-    for j in range(1,6):#columns
-        print ("*",end=" ")
-    print()
+from math import factorial,cbrt,pi,floor,ceil,exp2,pow
 
+print(factorial(5))
+print (cbrt(8))
 
+print(pi)
+
+print (floor(5.68)) #round
+print (ceil(5.68))  #round
+print (exp2(3))
+print (pow(4,5))
