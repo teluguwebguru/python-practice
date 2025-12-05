@@ -3,9 +3,13 @@ def show():
     interested=[]
     while True:
         print("1.New Enrollment\n2.Delete Enrollment\n3.Show Enrollments\n4.Exit")
-        c = int(input("please enter your choice[1-4]:"))
+        try:
+            c = int(input("please enter your choice[1-4]:"))
+        except ValueError:
+            print ("Please enter input from 1 to 4 only")
+            c=int(input("please enter your choice[1-4]:"))
 
-        match (c):
+        match c:
             case 1:
                 print("New Enrollment Selected")
                 rno=int(input("enter rno of the student:"))

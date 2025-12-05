@@ -1,11 +1,23 @@
-from math import factorial,cbrt,pi,floor,ceil,exp2,pow
+#two numbers division
+print ("welcome")
+try:
+    a = int(input("enter a value:"))
+    b=int(input("enter b value:"))
+    c = a / b
+    print(c)
+except ValueError:
+    print ("please enter integer inputs only")
+except ZeroDivisionError:
+    print ("b value must not be zero")
+except:
+    print ("Please check your input correctly")
+else:
+    print("there are no errors/exceptions in try block")
+finally:
+    print("i am in finally")
 
-print(factorial(5))
-print (cbrt(8))
 
-print(pi)
 
-print (floor(5.68)) #round
-print (ceil(5.68))  #round
-print (exp2(3))
-print (pow(4,5))
+print ("good bye")
+
+

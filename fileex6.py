@@ -1,0 +1,10 @@
+with open("abc1.txt","r+") as f:
+    print(f.tell())
+    print(f.readline())
+    f.seek(7)
+    print(f.readline())
+    print(f.tell())
+    f.seek(0)
+    print(f.tell())
+    f.write("java")
+    print(f.tell())
